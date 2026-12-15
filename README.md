@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+About me: Moonlight programmer
+
 <!--
 **bergstrasse/Bergstrasse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
